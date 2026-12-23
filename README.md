@@ -1,5 +1,7 @@
 # Nexus Job Board Backend
 
+[![CI](https://github.com/JojoBaPb/nexus-jobboard-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/JojoBaPb/nexus-jobboard-backend/actions/workflows/ci.yml)
+
 A Render-ready Django REST Framework API for job postings, company/category management, and role-based job applications with JWT authentication.
 
 ---

@@ -22,7 +22,7 @@ class ApplicationViewSet(viewsets.ModelViewSet):
 
         if user.is_staff:
             return Application.objects.all()
-        return Application.objects.filter(user=user)
+        return Application.objects.filter(applicant=user)
 
     def perform_create(self, serializer):
-        serializer.save(user=self.request.user)
+        serializer.save(applicant=self.request.user)
