@@ -14,7 +14,7 @@ jobs:
       DJANGO_SECRET_KEY: ci-test-secret-key-not-for-production
       ALLOWED_HOSTS: localhost,127.0.0.1,testserver
       DEBUG: "False"
-      DATABASE_URL: sqlite:///:memory:
+      DATABASE_URL: "sqlite:///:memory:"
 
     steps:
       - name: Checkout repository
